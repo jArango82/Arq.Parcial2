@@ -1,4 +1,4 @@
-# 🧮 Parcial 2 — Arquitectura de Software (MapReduce)
+#  Parcial 2 — Arquitectura de Software (MapReduce)
 
 ## Análisis Nutricional de la Canasta Familiar de Panamá con MapReduce
 
@@ -6,7 +6,7 @@ Este repositorio contiene la solución al examen parcial utilizando el paradigma
 
 ---
 
-## 📊 Estructura del Dataset (`data/datos.csv`)
+##  Estructura del Dataset (`data/datos.csv`)
 
 El archivo CSV contiene **96 alimentos** con **11 columnas** separadas por comas:
 
@@ -67,7 +67,7 @@ Get-Content data\datos.csv | python pregunta5\mapper.py | sort | python pregunta
 ```
 
 
-## 🔧 Explicación del Patrón MapReduce
+##  Explicación del Patrón MapReduce
 
 ```
 ┌─────────────┐     ┌──────────┐     ┌────────┐     ┌──────────────┐
@@ -84,14 +84,14 @@ Get-Content data\datos.csv | python pregunta5\mapper.py | sort | python pregunta
 
 ---
 
-## 📋 Requisitos
+##  Requisitos
 
 - **Python 3.6+** (no requiere librerías externas, solo la librería estándar)
 - El archivo `datos.csv` debe estar en la carpeta `data/` del proyecto
 
 ---
 
-## 👤 Autor
+##  Autor
 
 Juan Manuel Arango Bedoya
 Solución desarrollada para el Parcial 2 de Arquitectura de Software.
